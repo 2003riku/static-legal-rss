@@ -5,9 +5,17 @@
     <link>https://2003riku.github.io/static-legal-rss/</link>
     <description>複数の法律関連サイトから取得した最新ニュースを統合配信</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:30:21 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:17:13 +0900</lastBuildDate>
     <generator>Static Legal RSS Tool</generator>
     <atom:link href="https://2003riku.github.io/static-legal-rss/rss/combined.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>法廷で「暴力はやめよ」と叫んだ80代男性が肋骨打撲…提訴し退廷命令「聞き取れず」と主張、一審勝訴も東京高裁は「不当な行状」と認定、逆転敗訴</title>
+      <link>https://2003riku.github.io/static-legal-rss/</link>
+      <description>「暴力は絶対に許されない」――。裁判所の法廷で警備員に退廷させられた際、右肋骨打撲のケガを負ったとして、80代の男性が国に慰謝料などを求めた国家賠償請求訴訟の控訴審判決が12月17日、東京高裁で言い渡された。 東京高裁は、男性の請求を全面的に認めた一審・さいたま地裁判決を取り消し、請求を棄却。男性側の逆転敗訴となった。 主な争点は、男性に対して退廷命令が出されていたか、また、警備員が男性の身体をつかんだり押したりした行為が適法だったかという点だ。 高裁は、男性にも退廷命令が出されていたと認定。一方、法廷内の騒音によって男性が命令を聞き取れず、退廷命令を認識していなかったことも認めている。 そのうえで、退廷命令の発令に違法性はなく、警備員による有形力（身体的な力）の行使も必要かつ相当な範囲を超えていなかったとして、いずれも適法との判断を示した。 原告の石垣敏夫さん（85）は、2024年1月11日、東京高裁101号法廷で開かれた「安保法制違憲訴訟山梨」（以下「山梨訴訟」）の控訴審を傍聴していた。 当日は、山梨訴訟の当事者らが「主権者国民は棄却を認めない」と書かれたTシャツを着用。裁判長は着...</description>
+      <pubDate>Fri, 18 Dec 2026 13:09:41 +0900</pubDate>
+      <guid isPermaLink="false">2256a9179e09c151ba29ff841b5ba5dece22a66e</guid>
+      <category>刑事法</category>
+    </item>
     <item>
       <title>勤務時間削減で健康保険や年金も失うおそれ…「私たちの扱いはこんなに軽いのか」非正規公務員の労働相談、雇い止めが最多4割</title>
       <link>https://2003riku.github.io/static-legal-rss/</link>
@@ -799,14 +807,6 @@
       <pubDate>Thu, 19 Nov 2026 09:58:00 +0900</pubDate>
       <guid isPermaLink="false">9e72e6d0247d2784d93ba6ace3d72efcbbc38e91</guid>
       <category>刑事法</category>
-    </item>
-    <item>
-      <title>「これ以上働くモチベーションがない」約7割が“賃上げ実感なし”リハビリ職、介護・障害福祉施設で年収が全産業平均を50万円超下回る 1.8万人調査</title>
-      <link>https://2003riku.github.io/static-legal-rss/</link>
-      <description>「ベースアップが全くないので、正直これ以上長く働くモチベーションがない。このままでは今の仕事を続けることが難しい」――。リハビリテーションの専門職を対象にした調査には、こうした切実な声が数多く寄せられた。 脳梗塞の後の歩行訓練や、飲み込みの訓練、退院後の自宅での生活支援。親の介護や自分のけがで、理学療法士らの世話になる人は少なくない。その担い手たちの賃金が、介護や障害福祉の現場では全産業平均を50万円以上も下回っているという。 17日午後、日本理学療法士協会・日本作業療法士協会・日本言語聴覚士協会でつくる「リハビリテーション専門職団体協議会」が都内で会見し、理学療法士・作業療法士・言語聴覚士（以下、3療法士）の処遇改善実態調査の結果を公表した。 日本言語聴覚士協会の内山量史会長は「一時的な対応ではなく、継続的に賃金が上がる仕組みが必要だ」と訴えた。 調査は2026年7月にWEBで実施され、3団体の会員1万7717人（全会員の9.41％）と、3989施設が回答した。 全産業の平均年収（役職を除く）は497.9万円。これに対し、常勤の3療法士の2025年の平均年収は、病院などの医療施設で4...</description>
-      <pubDate>Wed, 18 Nov 2026 11:58:00 +0900</pubDate>
-      <guid isPermaLink="false">1d2fdfb72aa1db7147cc7282cbbaf7a5ee8576ec</guid>
-      <category>労働法</category>
     </item>
   </channel>
 </rss>
