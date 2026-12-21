@@ -5,9 +5,17 @@
     <link>https://2003riku.github.io/static-legal-rss/</link>
     <description>複数の法律関連サイトから取得した最新ニュースを統合配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:27:18 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:45:17 +0900</lastBuildDate>
     <generator>Static Legal RSS Tool</generator>
     <atom:link href="https://2003riku.github.io/static-legal-rss/rss/combined.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ドミノ・ピザ“新商品”表示も注文不可「がっかりさせてすみません」…2022年に指摘受けるも改善せず、弁護士「おとり広告の可能性」</title>
+      <link>https://2003riku.github.io/static-legal-rss/</link>
+      <description>宅配ピザ大手の「ドミノ・ピザ」が、新商品の需要調査のため、実際には注文できない商品をオンライン注文サイトに掲載していたことが、SNS上で物議を醸している。 同社は公式X上で12月15日に「お詫び」を発表し、需要調査が目的だったと説明した。今回の件について、消費者問題に詳しい雨宮知希弁護士は「おとり広告に該当する可能性が十分にある」と指摘する。 「おとり広告」とは、実際には購入できない商品を購入できるかのように表示することを意味し、景品表示法で規制されている。 発端は12月10日、ドミノ・ピザのオンライン注文画面のスクリーンショットが利用者によりXに投稿されたことだった。 画像には、赤地に白い文字で大きく「SORRY！」と書かれ、店員のイラストとともに「こちらの商品は調査目的のため、ご注文いただくことができません。がっかりさせてすみません」と表示されていた。 ドミノ・ピザ ジャパンによると、「調査」は12月7日から11日午前まで実施。今後の販売を検討している商品を通常の商品と並べ、利用者がどの商品を選ぶかを調べていたという。商品一覧や詳細ページには調査であることを示す記載がなく、カートに...</description>
+      <pubDate>Mon, 21 Dec 2026 12:45:45 +0900</pubDate>
+      <guid isPermaLink="false">60fd89f788e45edef5caf663ba5934e63b58d27e</guid>
+      <category>行政法</category>
+    </item>
     <item>
       <title>生活保護の障害者加算に“自治体ガチャ” 世田谷区は支給漏れ7年放置、別の政令市では“手帳の取り直し”要求…行政書士が問う、国の責務</title>
       <link>https://2003riku.github.io/static-legal-rss/</link>
@@ -799,14 +807,6 @@
       <pubDate>Fri, 20 Nov 2026 10:59:00 +0900</pubDate>
       <guid isPermaLink="false">9f34b2553cf89771ff588f685269c21312ef49f1</guid>
       <category>企業法</category>
-    </item>
-    <item>
-      <title>小林よしのり氏「愛子さまでなければ日本の将来はない」 旧宮家養子制度は“血統・女性差別”と国に慰謝料100万円求め提訴</title>
-      <link>https://2003riku.github.io/static-legal-rss/</link>
-      <description>漫画『おぼっちゃまくん』や『ゴーマニズム宣言』で知られる漫画家の小林よしのり氏が10月26日、皇族の養子縁組を認める改正皇室典範は憲法に反するとして、国に違憲の確認と損害賠償を求める訴えを東京地方裁判所に起こした。 10月24日に施行された改正皇室典範は38条1項で、皇族の養子になれる人を「皇族男子であった者の嫡男系嫡出（ちゃくだんけいちゃくしゅつ）の子孫である現に皇族でない年齢15年以上の男子」に限っている。 具体的に対象となるのは、戦後の1947年に皇籍を離脱した「旧11宮家」の男系男子の子孫だ。 原告の訴状では、旧11宮家の子孫かどうかという生まれや家柄の違いによって、皇族の養子になれる人とそうでない人を分けることは、家柄による差別を禁じた憲法14条に反すると主張。改正皇室典範が憲法違反で無効であることの確認や、慰謝料100万円の支払いなどを求めている。 11月19日に外国特派員協会（東京都・丸の内）で開かれた会見で、小林氏は「愛子さまこそがわしの誇り、愛子さまでなければ日本の将来はない」と語りつつ、「愛子さまが天皇になれないことが、日本国内でもまだ知られていない」と指摘。 「こ...</description>
-      <pubDate>Fri, 20 Nov 2026 10:38:00 +0900</pubDate>
-      <guid isPermaLink="false">9a19ca3231fb90e86962e6ad2c16ba452068106d</guid>
-      <category>刑事法</category>
     </item>
   </channel>
 </rss>
